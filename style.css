@@ -515,3 +515,17 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .app-nav svg { width: 50px; height: 42px; padding: 9px 13px; border-radius: 16px; }
   body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
 }
+
+/* Bar atas HP lebih lega: jauh dari tepi layar yang melengkung, lebih tinggi */
+@media (max-width: 760px) {
+  .bar, .bar.scrolled, .bar.open { padding: calc(1.05rem + env(safe-area-inset-top)) 1.6rem 1.05rem; }
+  .logo { gap: .7rem; }
+  .logo-mark { width: 30px; height: 30px; }
+  .lang-btn { width: 42px; height: 42px; }
+}
+@media (max-width: 360px) {
+  .bar, .bar.scrolled, .bar.open { padding-inline: 1.2rem; }
+}
+@media (max-width: 760px) {
+  .hero { padding-top: 7rem; }
+}
