@@ -543,3 +543,26 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
 .foot-info svg { flex: none; width: 20px; height: 20px; margin-top: .1rem; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .foot-info a { color: var(--cream); overflow-wrap: anywhere; transition: color .3s; }
 .foot-info a:hover { color: var(--gold-hi); }
+
+/* Logo baru: medali renda emas + "Anji" huruf sambung + COLLECTION kecil */
+.logo { gap: .7rem; letter-spacing: 0; text-transform: none; }
+.logo-medali { width: 64px; height: auto; flex: none; }
+.logo-nama { display: grid; justify-items: center; line-height: 1; }
+.logo-anji { font: 400 2.1rem/1 'Pinyon Script', cursive; color: var(--gold-hi); margin-bottom: -.15rem; }
+.logo-col { font: 600 .58rem var(--serif); letter-spacing: .42em; margin-right: -.42em; text-transform: uppercase; color: var(--gold); }
+.foot-grid .logo .logo-medali { width: 84px; }
+.foot-grid .logo .logo-anji { font-size: 2.6rem; }
+@media (max-width: 760px) {
+  .logo { gap: .55rem; }
+  .logo-medali { width: 54px; }
+  .logo-anji { font-size: 1.85rem; }
+  .logo-col { font-size: .52rem; }
+}
+.logo-medali { width: 78px; }
+.logo-anji { font-size: 2.5rem; margin-bottom: .05rem; }
+.logo-col { font-size: .62rem; }
+@media (max-width: 760px) {
+  .logo-medali { width: 56px; }
+  .logo-anji { font-size: 1.95rem; margin-bottom: .1rem; }
+  .logo-col { font-size: .5rem; letter-spacing: .36em; margin-right: -.36em; }
+}
