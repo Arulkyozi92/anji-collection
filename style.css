@@ -454,3 +454,14 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .bar { gap: .35rem; }
   .logo { font-size: .66rem; letter-spacing: .1em; }
 }
+
+/* Banner atas di HP: judul dan kedua tombol muat di layar pertama, tombol berdampingan */
+@media (max-width: 760px) {
+  .hero { min-height: auto; padding-top: 5.6rem; padding-bottom: 3rem; gap: 1.2rem; }
+  .hero-art { width: 46%; max-width: 200px; }
+  .hero .eyebrow { margin-bottom: .9rem; }
+  .hero h1 { font-size: 2.6rem; margin-bottom: 1rem; }
+  .hero .lead { font-size: .98rem; line-height: 1.65; margin-bottom: 1.6rem; }
+  .hero .actions { flex-wrap: nowrap; gap: .6rem; }
+  .hero .actions .btn { flex: 1 1 0; padding: .95rem .4rem; font-size: .68rem; letter-spacing: .14em; text-align: center; }
+}
