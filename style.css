@@ -506,3 +506,12 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .app-nav [aria-current] svg { background: rgba(201, 164, 92, .2); }
   .foot-grid nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem; }
 }
+
+/* Menu bawah HP hanya ikon; nama tetap ada untuk pembaca layar */
+@media (max-width: 760px) {
+  .app-nav { padding: .45rem .3rem; }
+  .app-nav a, .app-nav button { padding: 0; place-items: center; }
+  .app-nav span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .app-nav svg { width: 50px; height: 42px; padding: 9px 13px; border-radius: 16px; }
+  body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+}
