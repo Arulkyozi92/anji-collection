@@ -63,9 +63,11 @@ const DICT = {
   'Rok lilit · pilihan warna': ['Wrap skirt · several colours', 'Skirt lilit · pelbagai warna', '裹身裙 · 多色可选'],
 
   // bar atas, halaman, pencarian
-  'Beranda': ['Home', 'Laman utama', '首页'],
+  'Beranda': ['Home', 'Utama', '首页'],
   'Kategori': ['Categories', 'Kategori', '分类'],
   'Cara pesan': ['How to order', 'Cara tempah', '订购方式'],
+  'Chat': ['Chat', 'Chat', '聊天'],
+  'Menu': ['Menu', 'Menu', '菜单'],
   'Cari': ['Search', 'Cari', '搜索'],
   'Cari model atau motif': ['Search a style or motif', 'Cari model atau motif', '搜索款式或花纹'],
   'Chat admin lewat WhatsApp': ['Chat with our admin on WhatsApp', 'Chat admin melalui WhatsApp', '通过 WhatsApp 联系客服'],

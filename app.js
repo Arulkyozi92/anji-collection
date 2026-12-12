@@ -196,6 +196,12 @@ function setupSearch() {
     if (on) input.focus();
   };
   btn.addEventListener('click', () => open(!box.classList.contains('open')));
+  // menu bawah di HP: Cari membuka Koleksi dengan kolom cari
+  $('#nav-search').addEventListener('click', (e) => {
+    e.stopPropagation();
+    openPage('koleksi');
+    open(true);
+  });
   input.addEventListener('input', () => {
     filter.q = input.value;
     if (page !== 'koleksi') openPage('koleksi');
@@ -358,7 +364,9 @@ setupForm();
 setupMenu();
 setupSearch();
 setupReveal();
-if (WHATSAPP) $('#wa-top').href = chatLink('wa', `Halo ${BRAND}, saya mau tanya koleksinya.`);
-else $('#wa-top').removeAttribute('target');
+for (const a of [$('#wa-top'), $('#nav-wa')]) {
+  if (WHATSAPP) a.href = chatLink('wa', `Halo ${BRAND}, saya mau tanya koleksinya.`);
+  else a.removeAttribute('target');
+}
 addEventListener('hashchange', route);
 route();

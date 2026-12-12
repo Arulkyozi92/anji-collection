@@ -465,3 +465,25 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .hero .actions { flex-wrap: nowrap; gap: .6rem; }
   .hero .actions .btn { flex: 1 1 0; padding: .95rem .4rem; font-size: .68rem; letter-spacing: .14em; text-align: center; }
 }
+
+/* Menu bawah di HP (ikon + nama), menggantikan menu ≡ dan ikon cari di bar atas */
+.app-nav { display: none; }
+@media (max-width: 760px) {
+  .menu, .menu-btn, #open-search { display: none !important; }
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  .app-nav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 12;
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    padding: .45rem .3rem calc(.45rem + env(safe-area-inset-bottom));
+    background: rgba(14, 11, 8, .9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+  }
+  .app-nav a, .app-nav button {
+    position: relative; display: grid; justify-items: center; gap: .3rem; padding: .35rem 0;
+    background: none; border: 0; color: var(--muted); font: 400 .66rem var(--sans); letter-spacing: .04em; cursor: pointer;
+  }
+  .app-nav svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .app-nav [aria-current] { color: var(--gold-hi); }
+  .app-nav [aria-current]::before { content: ''; position: absolute; top: -.45rem; width: 28px; height: 2px; border-radius: 2px; background: var(--gold); }
+  .app-nav span { white-space: nowrap; }
+}
