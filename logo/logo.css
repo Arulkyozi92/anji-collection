@@ -1,0 +1,4 @@
+html, body { margin: 0; }
+body { --bg: #0e0b08; background: radial-gradient(circle at 50% 38%, #2b1a0f, #0e0b08 70%); }
+body.bening { background: transparent; }
+svg { display: block; width: 1000px; height: 1000px; }
