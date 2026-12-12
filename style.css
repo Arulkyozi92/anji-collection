@@ -487,3 +487,22 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .app-nav [aria-current]::before { content: ''; position: absolute; top: -.45rem; width: 28px; height: 2px; border-radius: 2px; background: var(--gold); }
   .app-nav span { white-space: nowrap; }
 }
+
+/* Menu bawah HP: kaca transparan melayang, pilihan aktif ditandai lingkup emas lembut di ikonnya */
+@media (max-width: 760px) {
+  body { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+  .app-nav {
+    left: .75rem; right: .75rem; bottom: calc(.6rem + env(safe-area-inset-bottom));
+    padding: .4rem .25rem;
+    background: rgba(20, 15, 10, .38);
+    backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(230, 201, 138, .18); border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+  }
+  .app-nav a, .app-nav button { gap: .2rem; padding: .2rem 0; color: rgba(243, 233, 214, .75); }
+  .app-nav svg { width: 40px; height: 30px; padding: 4px 9px; border-radius: 14px; transition: background .3s; }
+  .app-nav [aria-current]::before { display: none; }
+  .app-nav [aria-current] { color: var(--gold-hi); }
+  .app-nav [aria-current] svg { background: rgba(201, 164, 92, .2); }
+  .foot-grid nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem; }
+}
