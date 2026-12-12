@@ -123,23 +123,25 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 1000" width="
     .vein {{ stroke: var(--bg, #0e0b08); stroke-width: 2; stroke-linecap: round; }}
     .lace {{ fill: none; stroke: url(#emas); stroke-width: 3.5; }}
     .brand {{ font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 200px; letter-spacing: 6px; fill: url(#emas-teks); }}
-    .sub {{ font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 50px; letter-spacing: 18px; fill: url(#emas-teks); }}
+    .sub {{ font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px; letter-spacing: 10px; fill: url(#emas-teks); }}
     .rule {{ stroke: #c9a45c; stroke-width: 2; }}
   </style>
   <path class="lace" d="{lace}"/>{''.join(out)}{beads}{ring}
   <use href="#separuh"/><use href="#separuh" transform="translate({2*CX} 0) scale(-1 1)"/>
   {center}
-  <text class="brand" x="{CX}" y="742" text-anchor="middle">Anji</text>
-  <text class="sub" x="{CX + 9}" y="850" text-anchor="middle">COLLECTION</text>
-  <path class="rule" d="M270,900 H470 M530,900 H730"/>
-  <path class="petal" d="M{CX},888 L{CX+11},900 L{CX},912 L{CX-11},900Z"/>
+  <text class="brand" id="anji" x="{CX}" y="742" text-anchor="middle">Anji</text>
+  <text class="sub" id="col" x="{CX}" y="826" text-anchor="end">COLLECTION</text>
+  <path class="rule" d="M300,880 H470 M530,880 H700"/>
+  <path class="petal" d="M{CX},869 L{CX+11},880 L{CX},891 L{CX-11},880Z"/>
 </svg>'''
 
 page = f'''<!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><title>Logo Anji Collection</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&display=block">
 <link rel="stylesheet" href="logo.css">
-</head><body>{svg}<script>if (location.search.includes('bening')) document.body.className = 'bening';</script></body></html>
+</head><body>{svg}<script>if (location.search.includes('bening')) document.body.className = 'bening';
+// COLLECTION berakhir di ujung kanan huruf Anji, diukur setelah huruf termuat
+document.fonts.ready.then(() => {{ const b = document.getElementById('anji').getBBox(); document.getElementById('col').setAttribute('x', b.x + b.width - 4); }});</script></body></html>
 '''
 root = pathlib.Path(__file__).resolve().parent.parent / 'logo'
 (root / 'logo-anji.html').write_text(page)

@@ -584,3 +584,14 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .logo-anji { font-size: 1.7rem; }
   .logo-nama { row-gap: .25rem; }
 }
+/* COLLECTION kecil, berakhir tepat di ujung Anji (tidak lebih lebar dari Anji) */
+.logo-nama { justify-items: end; row-gap: .15rem; }
+.logo-col, .foot-grid .logo .logo-col { font-size: .46rem; letter-spacing: .3em; margin-right: -.3em; }
+.foot-grid .logo .logo-col { font-size: .54rem; }
+@media (max-width: 760px) {
+  .logo-nama { row-gap: .1rem; }
+  .logo-col { font-size: .4rem; letter-spacing: .26em; margin-right: -.26em; }
+}
+.logo-col, .foot-grid .logo .logo-col { font-size: .42rem; letter-spacing: .2em; margin-right: -.2em; }
+.foot-grid .logo .logo-col { font-size: .5rem; }
+@media (max-width: 760px) { .logo-col { font-size: .36rem; letter-spacing: .18em; margin-right: -.18em; } }
