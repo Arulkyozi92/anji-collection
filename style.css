@@ -574,3 +574,13 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .logo-nama { row-gap: .4rem; }
   .logo-anji { margin-bottom: 0; }
 }
+/* "Anji" dengan serif miring Cormorant: elegan dan ringkas (ganti huruf sambung yang terlalu lebar) */
+.logo-anji, .foot-grid .logo .logo-anji { font-family: var(--serif); font-style: italic; font-weight: 500; letter-spacing: .04em; }
+.logo-anji { font-size: 2.1rem; }
+.foot-grid .logo .logo-anji { font-size: 2.5rem; }
+.logo-nama { row-gap: .3rem; }
+.foot-grid .logo .logo-nama { row-gap: .4rem; }
+@media (max-width: 760px) {
+  .logo-anji { font-size: 1.7rem; }
+  .logo-nama { row-gap: .25rem; }
+}
