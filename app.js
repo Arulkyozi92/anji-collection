@@ -1,4 +1,4 @@
-import { BRAND, WHATSAPP, TELEGRAM } from './config.js';
+import { BRAND, WHATSAPP, WHATSAPP_TAMPIL, TELEGRAM, ALAMAT, WEBSITE } from './config.js';
 import { t, productName, onLanguage, setupLanguage } from './i18n.js';
 
 // Produk dari foto di folder foto/ (dari WhatsApp, 12 Des 2026). Nama motif = perkiraan dari coraknya.
@@ -368,5 +368,11 @@ for (const a of [$('#wa-top'), $('#nav-wa')]) {
   if (WHATSAPP) a.href = chatLink('wa', `Halo ${BRAND}, saya mau tanya koleksinya.`);
   else a.removeAttribute('target');
 }
+// Footer: alamat, nomor WhatsApp, website (dari config.js)
+if (ALAMAT) $('#foot-alamat').textContent = ALAMAT;
+$('#foot-wa').textContent = WHATSAPP ? `WhatsApp ${WHATSAPP_TAMPIL || '+' + WHATSAPP}` : t('{app} (nomor menyusul)', { app: 'WhatsApp' });
+if (WHATSAPP) $('#foot-wa').href = chatLink('wa', `Halo ${BRAND}, saya mau tanya koleksinya.`);
+$('#foot-web').href = WEBSITE;
+$('#foot-web').textContent = WEBSITE.replace(/^https?:\/\//, '').replace(/\/$/, '');
 addEventListener('hashchange', route);
 route();

@@ -66,6 +66,7 @@ const DICT = {
   'Beranda': ['Home', 'Utama', '首页'],
   'Kategori': ['Categories', 'Kategori', '分类'],
   'Cara pesan': ['How to order', 'Cara tempah', '订购方式'],
+  'Alamat menyusul': ['Address coming soon', 'Alamat akan menyusul', '地址即将公布'],
   'Chat': ['Chat', 'Chat', '聊天'],
   'Menu': ['Menu', 'Menu', '菜单'],
   'Cari': ['Search', 'Cari', '搜索'],

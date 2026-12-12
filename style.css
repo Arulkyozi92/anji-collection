@@ -536,3 +536,10 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
   border-color: rgba(230, 201, 138, .14);
 }
+
+/* Footer: alamat, WhatsApp, website */
+.foot-info { display: grid; gap: .9rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .95rem; }
+.foot-info li { display: flex; align-items: flex-start; gap: .75rem; }
+.foot-info svg { flex: none; width: 20px; height: 20px; margin-top: .1rem; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.foot-info a { color: var(--cream); overflow-wrap: anywhere; transition: color .3s; }
+.foot-info a:hover { color: var(--gold-hi); }
