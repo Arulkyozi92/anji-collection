@@ -291,12 +291,38 @@ function translatePage() {
   document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
 }
 
+// Bahasa awal menurut wilayah pengunjung, dibaca dari zona waktu HP/komputernya
+// (tanpa izin lokasi dan tanpa layanan luar). Pilihan di tombol bendera tetap diingat dan menang.
+const REGION_TZ = {
+  id: ['Asia/Jakarta', 'Asia/Pontianak', 'Asia/Makassar', 'Asia/Jayapura'],
+  ms: ['Asia/Kuala_Lumpur', 'Asia/Kuching', 'Asia/Brunei'],
+  zh: ['Asia/Shanghai', 'Asia/Urumqi', 'Asia/Chongqing', 'Asia/Harbin', 'Asia/Hong_Kong', 'Asia/Macau', 'Asia/Taipei'],
+  en: ['Asia/Singapore'],
+};
+const REGION_CODE = { ID: 'id', MY: 'ms', BN: 'ms', CN: 'zh', HK: 'zh', MO: 'zh', TW: 'zh', SG: 'en' };
+
+/** Bahasa untuk wilayah: zona waktu dulu, lalu kode wilayah bahasa HP (mis. en-MY), lalu bahasa HP, lalu Inggris. */
+export function langForRegion(tz, browserLangs) {
+  for (const [code, zones] of Object.entries(REGION_TZ)) if (zones.includes(tz)) return code;
+  for (const l of browserLangs) {
+    const region = (l.split('-')[1] || '').toUpperCase();
+    if (REGION_CODE[region]) return REGION_CODE[region];
+  }
+  for (const l of browserLangs) {
+    const c = l.slice(0, 2).toLowerCase();
+    if (c === 'id' || c === 'in') return 'id';
+    if (LANGS.some((x) => x.code === c)) return c;
+  }
+  return 'en';
+}
+
 function pickStart() {
   const fromLink = new URLSearchParams(location.search).get('lang');
   const saved = localStorage.getItem('anji-lang');
-  const phone = (navigator.language || '').slice(0, 2);
-  for (const c of [fromLink, saved, phone]) if (LANGS.some((l) => l.code === c)) return c;
-  return 'id';
+  for (const c of [fromLink, saved]) if (LANGS.some((l) => l.code === c)) return c;
+  let tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch { /* browser lama */ }
+  return langForRegion(tz, navigator.languages?.length ? [...navigator.languages] : [navigator.language || '']);
 }
 
 export function setLanguage(code) {
