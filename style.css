@@ -595,3 +595,7 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
 .logo-col, .foot-grid .logo .logo-col { font-size: .42rem; letter-spacing: .2em; margin-right: -.2em; }
 .foot-grid .logo .logo-col { font-size: .5rem; }
 @media (max-width: 760px) { .logo-col { font-size: .36rem; letter-spacing: .18em; margin-right: -.18em; } }
+/* Kontak footer lebih rapat */
+.foot-info { gap: .45rem; font-size: .9rem; }
+.foot-info li { gap: .6rem; align-items: center; }
+.foot-info svg { width: 17px; height: 17px; margin-top: 0; }
