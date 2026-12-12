@@ -566,3 +566,11 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .logo-anji { font-size: 1.95rem; margin-bottom: .1rem; }
   .logo-col { font-size: .5rem; letter-spacing: .36em; margin-right: -.36em; }
 }
+/* Ekor huruf j pada Anji tidak menyentuh COLLECTION */
+.logo-nama { row-gap: .5rem; }
+.logo-anji, .foot-grid .logo .logo-anji { margin-bottom: 0; }
+.foot-grid .logo .logo-nama { row-gap: .65rem; }
+@media (max-width: 760px) {
+  .logo-nama { row-gap: .4rem; }
+  .logo-anji { margin-bottom: 0; }
+}
