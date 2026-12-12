@@ -529,3 +529,10 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
 @media (max-width: 760px) {
   .hero { padding-top: 7rem; }
 }
+
+/* Bar atas: kaca transparan seperti menu bawah, isi halaman tampak samar di belakangnya */
+.bar.scrolled, .bar.open {
+  background: rgba(20, 15, 10, .38);
+  backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-color: rgba(230, 201, 138, .14);
+}
