@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anji Collection · Busana Batik</title>
+  <meta name="description" content="Blus, rok, dan celana kulot batik wanita. Pesan langsung lewat WhatsApp.">
+  <meta name="theme-color" content="#0e0b08">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Cinzel:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <!-- Motif batik digambar sendiri, dipakai ulang di seluruh halaman -->
+  <svg class="defs" aria-hidden="true">
+    <defs>
+      <pattern id="p-kawung" width="40" height="40" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <ellipse cx="10" cy="10" rx="5" ry="12.5" transform="rotate(-45 10 10)"/>
+          <ellipse cx="30" cy="10" rx="5" ry="12.5" transform="rotate(45 30 10)"/>
+          <ellipse cx="10" cy="30" rx="5" ry="12.5" transform="rotate(45 10 30)"/>
+          <ellipse cx="30" cy="30" rx="5" ry="12.5" transform="rotate(-45 30 30)"/>
+        </g>
+        <g fill="currentColor">
+          <circle cx="20" cy="20" r="1.8"/><circle cx="0" cy="0" r="1.8"/><circle cx="40" cy="0" r="1.8"/><circle cx="0" cy="40" r="1.8"/><circle cx="40" cy="40" r="1.8"/>
+          <circle cx="10" cy="10" r=".9"/><circle cx="30" cy="10" r=".9"/><circle cx="10" cy="30" r=".9"/><circle cx="30" cy="30" r=".9"/>
+        </g>
+      </pattern>
+      <pattern id="p-parang" width="30" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M1 0V22M29 0V22"/>
+          <path d="M15 0C25 5 5 17 15 22"/>
+          <path d="M11 0C19 5 1 17 11 22" stroke-opacity=".5"/>
+        </g>
+        <g fill="currentColor"><circle cx="23" cy="11" r="1.6"/><circle cx="6" cy="4" r="1"/><circle cx="6" cy="18" r="1"/></g>
+      </pattern>
+      <pattern id="p-mega" width="130" height="100" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <g id="awan-set">
+            <path id="awan" d="M14 62Q8 46 26 44Q26 26 48 30Q58 14 78 26Q100 22 100 42Q116 46 108 62Q60 70 14 62Z"/>
+            <use href="#awan" transform="translate(60 54) scale(.74) translate(-60 -54)"/>
+            <use href="#awan" transform="translate(60 56) scale(.48) translate(-60 -56)"/>
+          </g>
+          <g stroke-opacity=".55">
+            <use href="#awan-set" transform="translate(-65 50)"/><use href="#awan-set" transform="translate(65 50)"/>
+            <use href="#awan-set" transform="translate(-65 -50)"/><use href="#awan-set" transform="translate(65 -50)"/>
+          </g>
+        </g>
+      </pattern>
+      <pattern id="p-truntum" width="32" height="32" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <g id="bintang">
+            <ellipse cx="8" cy="4" rx="1.6" ry="3.2"/><ellipse cx="8" cy="12" rx="1.6" ry="3.2"/>
+            <ellipse cx="4" cy="8" rx="3.2" ry="1.6"/><ellipse cx="12" cy="8" rx="3.2" ry="1.6"/>
+          </g>
+          <use href="#bintang" transform="translate(16 16)"/>
+        </g>
+        <g fill="currentColor"><circle cx="8" cy="8" r="1"/><circle cx="24" cy="24" r="1"/><circle cx="24" cy="8" r=".7"/><circle cx="8" cy="24" r=".7"/></g>
+      </pattern>
+      <pattern id="p-lereng" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 2H18M0 16H18"/><path d="M0 9Q4.5 5 9 9T18 9"/></g>
+        <g fill="currentColor"><circle cx="4.5" cy="12.5" r=".8"/><circle cx="13.5" cy="5.5" r=".8"/></g>
+      </pattern>
+      <pattern id="p-sekar" width="48" height="48" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="4"/>
+          <path d="M24 6V15M24 33V42M6 24H15M33 24H42M11 11L17.6 17.6M30.4 30.4L37 37M37 11L30.4 17.6M17.6 30.4L11 37"/>
+          <path d="M0 0L6 6M48 0L42 6M0 48L6 42M48 48L42 42" stroke-opacity=".6"/>
+        </g>
+      </pattern>
+    </defs>
+  </svg>
+
+  <header class="bar" id="atas">
+    <a class="logo" href="#atas" aria-label="Ke atas">
+      <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true"><rect width="40" height="40" fill="url(#p-kawung)"/><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor"/></svg>
+      <span data-brand>Anji Collection</span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#beranda" data-go="beranda">Beranda</a>
+      <a href="#koleksi" data-go="koleksi">Koleksi</a>
+      <a href="#cara-pesan" data-go="cara-pesan">Cara pesan</a>
+    </nav>
+    <div class="bar-tools">
+      <div class="search" id="search">
+        <input id="q" type="search" placeholder="Cari model atau motif" aria-label="Cari model atau motif" autocomplete="off">
+        <button type="button" class="icon-btn" id="open-search" aria-label="Cari" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></button>
+      </div>
+      <div class="lang" id="lang">
+        <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa"><img alt="" width="26" height="26"><span></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <ul class="lang-list" role="menu"></ul>
+      </div>
+      <a class="icon-btn" id="wa-top" href="#kontak" target="_blank" rel="noopener" aria-label="Chat admin lewat WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4A8 8 0 1 1 20 11.5Z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></a>
+    </div>
+    <button class="menu-btn" id="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" data-page="beranda">
+      <div class="hero-motif" aria-hidden="true"><svg><rect width="100%" height="100%" fill="url(#p-kawung)"/></svg></div>
+      <div class="hero-text">
+        <p class="eyebrow reveal">Busana batik wanita</p>
+        <h1 class="reveal">Anggun dalam<br><em>setiap motif</em></h1>
+        <p class="lead reveal">Blus, rok, dan celana kulot batik dengan motif klasik dan kontemporer, dari parang dan mega mendung sampai ikat etnik. Nyaman dipakai, siap tampil di mana saja.</p>
+        <div class="actions reveal">
+          <a class="btn btn-gold" href="#koleksi">Lihat koleksi</a>
+          <a class="btn btn-line" href="#filosofi">Makna motif</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="medallion">
+          <defs><clipPath id="bulat"><circle cx="200" cy="200" r="150"/></clipPath></defs>
+          <circle cx="200" cy="200" r="196" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+          <circle cx="200" cy="200" r="180" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-dasharray="2 6"/>
+          <g class="spin"><rect x="50" y="50" width="300" height="300" fill="url(#p-parang)" clip-path="url(#bulat)" opacity=".55"/></g>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="currentColor"/>
+          <circle cx="200" cy="200" r="78" fill="#0e0b08" stroke="currentColor"/>
+          <g class="spin-back"><g fill="none" stroke="currentColor" stroke-width="1.2">
+            <ellipse cx="200" cy="168" rx="16" ry="34"/><ellipse cx="200" cy="232" rx="16" ry="34"/>
+            <ellipse cx="168" cy="200" rx="34" ry="16"/><ellipse cx="232" cy="200" rx="34" ry="16"/>
+          </g><circle cx="200" cy="200" r="5" fill="currentColor"/></g>
+        </svg>
+      </div>
+      <a class="scroll-hint" href="#angka" aria-label="Gulir ke bawah"><span></span></a>
+    </section>
+
+    <section class="stats" id="angka" data-page="beranda" aria-label="Anji Collection">
+      <div class="stat reveal"><span class="stat-num" data-stat="model">0</span><span class="stat-label">Model</span></div>
+      <div class="stat reveal"><span class="stat-num" data-stat="warna">0</span><span class="stat-label">Pilihan warna</span></div>
+      <div class="stat reveal"><span class="stat-num" data-stat="bahan">0</span><span class="stat-label">Bahan</span></div>
+      <div class="stat reveal"><span class="stat-num" data-stat="jenis">0</span><span class="stat-label">Jenis</span></div>
+    </section>
+
+    <div class="ticker" id="ticker" data-page="beranda"><div class="ticker-track"></div></div>
+
+    <section class="section cats-section" data-page="beranda">
+      <div class="head reveal">
+        <h2>Temukan <em>batik terbaikmu</em></h2>
+      </div>
+      <div class="cats" id="cats"></div>
+    </section>
+
+    <section class="cta-band" data-page="beranda">
+      <div class="cta-inner reveal">
+        <h2>Siap pesan? Cukup lewat <em>WhatsApp</em></h2>
+        <a class="btn btn-gold" href="#koleksi">Belanja sekarang</a>
+      </div>
+    </section>
+
+    <section class="section how" id="cara-pesan" data-page="beranda cara-pesan">
+      <div class="head how-head reveal">
+        <p class="eyebrow">Cara pesan</p>
+        <h2>Pesan dalam <em>tiga langkah</em></h2>
+      </div>
+      <ol class="how-steps">
+        <li class="how-step reveal"><span class="how-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a2 2 0 0 1 4 0V11m0-1.5a2 2 0 0 1 4 0V12m0-1a2 2 0 0 1 4 0v4.5a6.5 6.5 0 0 1-6.5 6.5h-1A6.5 6.5 0 0 1 8 19l-3.3-4.3a1.8 1.8 0 0 1 2.8-2.3L9 14"/></svg></span><h3>Pilih model dan warna</h3><p>Lihat koleksi, lalu tekan kotak kecil di bawah foto untuk melihat tiap pilihan warna.</p></li>
+        <li class="how-step reveal"><span class="how-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7 3 3 7.5L21 3Z"/><path d="m10 13.5 4.5-4.5"/></svg></span><h3>Tekan pesan, kirim lewat WhatsApp</h3><p>Chat dengan admin terbuka dengan nama model dan warnanya sudah terisi. Tinggal tekan kirim.</p></li>
+        <li class="how-step reveal"><span class="how-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20Z"/></svg></span><h3>Admin membalas</h3><p>Admin membalas di chat yang sama soal harga, stok, ukuran, pembayaran, dan pengiriman.</p></li>
+      </ol>
+      <ul class="quick reveal" data-page="cara-pesan">
+        <li><span class="perk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4A8 8 0 1 1 20 11.5Z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg></span><span><b>Pesan lewat WhatsApp</b><small>Admin siap bantu di chat</small></span></li>
+        <li><span class="perk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l4 4-3 2.5V21H7V9.5L4 7l4-4Z"/><path d="M9 3a3 3 0 0 0 6 0"/></svg></span><span><b>Ukuran L dan XL</b><small>Atasan ikut bentuk badan</small></span></li>
+        <li><span class="perk-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="4"/><circle cx="16" cy="9" r="4"/><circle cx="12" cy="15.5" r="4"/></svg></span><span><b>Banyak pilihan warna</b><small>Rok dan celana kulot</small></span></li>
+      </ul>
+    </section>
+
+    <section class="section" id="koleksi" data-page="koleksi">
+      <div class="head reveal">
+        <p class="eyebrow">Koleksi</p>
+        <h2>Pilihan <em>musim ini</em></h2>
+        <p class="note">Harga dan stok warna langsung tanya admin lewat WhatsApp.</p>
+      </div>
+      <div class="tabs reveal" id="jenis" role="group" aria-label="Pilih jenis">
+        <button type="button" data-jenis="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-jenis="atasan" aria-pressed="false">Atasan</button>
+        <button type="button" data-jenis="kulot" aria-pressed="false">Celana kulot</button>
+        <button type="button" data-jenis="rok" aria-pressed="false">Rok</button>
+      </div>
+      <div class="grid" id="produk"></div>
+      <p class="empty" id="kosong" hidden>Model tidak ditemukan. Coba kata lain atau tanya admin.</p>
+    </section>
+
+    <section class="section band" id="filosofi" data-page="beranda">
+      <div class="head reveal">
+        <p class="eyebrow">Filosofi motif</p>
+        <h2>Setiap goresan <em>membawa makna</em></h2>
+      </div>
+      <div class="story">
+        <article class="motif reveal">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="url(#p-kawung)"/><circle cx="60" cy="60" r="58" fill="none" stroke="currentColor"/></svg>
+          <h3>Kawung</h3>
+          <p>Empat bulatan yang mengelilingi satu titik, seperti buah aren yang dibelah. Melambangkan hati yang bersih, pengendalian diri, dan pemimpin yang menjadi pusat bagi sekitarnya.</p>
+        </article>
+        <article class="motif reveal">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="url(#p-parang)"/><circle cx="60" cy="60" r="58" fill="none" stroke="currentColor"/></svg>
+          <h3>Parang</h3>
+          <p>Garis miring bersambung tanpa putus, seperti ombak yang terus menghantam karang. Lambang semangat yang tidak pernah padam dan tekad untuk terus memperbaiki diri.</p>
+        </article>
+        <article class="motif reveal">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="url(#p-mega)"/><circle cx="60" cy="60" r="58" fill="none" stroke="currentColor"/></svg>
+          <h3>Mega Mendung</h3>
+          <p>Awan berlapis dari pesisir Cirebon, yang teduh dan membawa hujan. Mengajarkan kesabaran: hati yang tetap sejuk dan tidak mudah marah dalam keadaan apa pun.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="keunggulan" data-page="beranda">
+      <div class="head reveal">
+        <p class="eyebrow">Keunggulan</p>
+        <h2>Nyaman dipakai, <em>mudah dipesan</em></h2>
+      </div>
+      <div class="perks">
+        <div class="perk reveal"><span class="num">01</span><h3>Katun street ciaji</h3><p>Bahan katun yang jatuh dan mengikuti bentuk badan, adem dipakai seharian.</p></div>
+        <div class="perk reveal"><span class="num">02</span><h3>Pilihan bahan mikro</h3><p>Bahan ringan dengan harga lebih ramah, cocok untuk dipakai sehari-hari.</p></div>
+        <div class="perk reveal"><span class="num">03</span><h3>Ukuran L dan XL</h3><p>Atasan tersedia dalam ukuran L dan XL. Rok dan celana kulot hadir dalam banyak pilihan warna.</p></div>
+      </div>
+    </section>
+
+    <section class="section band" id="testimoni" data-page="beranda">
+      <div class="head reveal">
+        <p class="eyebrow">Testimoni</p>
+        <h2>Kata <em>mereka</em></h2>
+      </div>
+      <div class="testi">
+        <figure class="testi-empty reveal"><span class="quote">“</span><figcaption>Tempat testimoni pembeli pertama.<br>Akan diisi dengan kata-kata pembeli asli.</figcaption></figure>
+        <figure class="testi-empty reveal"><span class="quote">“</span><figcaption>Tempat testimoni pembeli kedua.<br>Akan diisi dengan kata-kata pembeli asli.</figcaption></figure>
+        <figure class="testi-empty reveal"><span class="quote">“</span><figcaption>Tempat testimoni pembeli ketiga.<br>Akan diisi dengan kata-kata pembeli asli.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontak" data-page="beranda cara-pesan">
+      <div class="contact-motif" aria-hidden="true"><svg><rect width="100%" height="100%" fill="url(#p-mega)"/></svg></div>
+      <div class="head reveal">
+        <p class="eyebrow">Pesan &amp; konsultasi</p>
+        <h2>Butuh saran <em>model?</em></h2>
+        <p class="lead">Ceritakan acara, ukuran, atau motif yang Anda inginkan. Kami membalas secara pribadi.</p>
+      </div>
+      <form class="order reveal" id="order">
+        <label>Nama<input name="nama" required maxlength="80" autocomplete="name"></label>
+        <label>Model yang diminati
+          <select name="motif" id="motif-pilih"><option value="">Belum tahu, minta saran</option></select>
+        </label>
+        <label class="wide">Pesan<textarea name="pesan" rows="3" maxlength="500" placeholder="Misalnya: untuk kondangan bulan depan, ukuran XL, warna biru"></textarea></label>
+        <div class="wide actions">
+          <button class="btn btn-gold" type="submit" data-via="wa">Kirim lewat WhatsApp</button>
+          <button class="btn btn-line" type="submit" data-via="tg">Kirim lewat Telegram</button>
+        </div>
+        <p class="wide note" id="order-note" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-band" aria-hidden="true"><svg><rect width="100%" height="100%" fill="url(#p-parang)"/></svg></div>
+    <div class="foot-grid">
+      <div>
+        <p class="logo"><span data-brand>Anji Collection</span></p>
+      </div>
+      <nav>
+        <a href="#beranda">Beranda</a><a href="#koleksi">Koleksi</a><a href="#cara-pesan">Cara pesan</a><a href="#kontak">Kontak</a>
+      </nav>
+      <p class="muted small">© <span id="tahun"></span> <span data-brand>Anji Collection</span>.</p>
+    </div>
+  </footer>
+</body>
+</html>

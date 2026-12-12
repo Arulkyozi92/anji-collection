@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#C9A45C" stroke-opacity=".08" stroke-width="1">
+  <!-- kawung: empat kelopak di tiap titik, ubin bertemu di sudut -->
+  <ellipse cx="10" cy="10" rx="5" ry="12.5" transform="rotate(-45 10 10)"/>
+  <ellipse cx="30" cy="10" rx="5" ry="12.5" transform="rotate(45 30 10)"/>
+  <ellipse cx="10" cy="30" rx="5" ry="12.5" transform="rotate(45 10 30)"/>
+  <ellipse cx="30" cy="30" rx="5" ry="12.5" transform="rotate(-45 30 30)"/>
+  <g fill="#C9A45C" fill-opacity=".08" stroke="none">
+    <circle cx="20" cy="20" r="1.8"/><circle cx="0" cy="0" r="1.8"/><circle cx="40" cy="0" r="1.8"/><circle cx="0" cy="40" r="1.8"/><circle cx="40" cy="40" r="1.8"/>
+  </g>
+</svg>
