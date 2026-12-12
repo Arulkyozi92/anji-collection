@@ -428,3 +428,29 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
   .lang-btn img { width: 24px; height: 24px; }
   .bar { padding-inline: .9rem; }
 }
+
+/* Bar atas di HP: tiga tombol bulat sama besar dan berjarak sama di kanan, logo di kiri */
+@media (max-width: 760px) {
+  .bar { display: flex; gap: .5rem; }
+  .bar-tools { margin-left: auto; }
+  .bar-tools { gap: .5rem; }
+  .icon-btn, .lang-btn, .menu-btn {
+    width: 40px; height: 40px; padding: 0; border: 1px solid var(--line); border-radius: 50%;
+    display: grid; place-items: center; place-content: center;
+  }
+  .lang-btn img { width: 26px; height: 26px; box-shadow: none; }
+  .icon-btn svg { width: 19px; height: 19px; }
+  .menu-btn { margin-left: 0; gap: 5px; }
+  .menu-btn span { width: 17px; }
+  .open .menu-btn span:first-child { transform: translateY(3px) rotate(45deg); }
+  .open .menu-btn span:last-child { transform: translateY(-3px) rotate(-45deg); }
+  .logo { font-size: .78rem; letter-spacing: .18em; }
+}
+@media (max-width: 360px) {
+  .icon-btn, .lang-btn, .menu-btn { width: 36px; height: 36px; }
+  .lang-btn img { width: 22px; height: 22px; }
+  .bar-tools { gap: .35rem; }
+  .menu-btn { margin-left: 0; }
+  .bar { gap: .35rem; }
+  .logo { font-size: .66rem; letter-spacing: .1em; }
+}
