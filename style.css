@@ -599,3 +599,22 @@ body[data-page="koleksi"] #koleksi, body[data-page="cara-pesan"] #cara-pesan { p
 .foot-info { gap: .45rem; font-size: .9rem; }
 .foot-info li { gap: .6rem; align-items: center; }
 .foot-info svg { width: 17px; height: 17px; margin-top: 0; }
+
+/* Logo asli Anji Collection (kiriman WA): lambang + tulisan Cinzel, footer pakai logo utuh */
+.logo-lambang { width: 50px; height: 50px; flex: none; }
+.logo-nama { justify-items: start; row-gap: .3rem; }
+.logo-anji { font: 500 1.15rem/1 'Cinzel', var(--serif); font-style: normal; letter-spacing: .08em; color: var(--gold-hi); white-space: nowrap; }
+.logo-col { font: 500 .5rem/1 'Cinzel', var(--serif); letter-spacing: .32em; margin-right: 0; color: var(--gold); white-space: nowrap; }
+.logo-foot { margin: 0; }
+.logo-foot img { width: 170px; height: auto; display: block; }
+@media (max-width: 760px) {
+  .logo { gap: .55rem; }
+  .logo-lambang { width: 40px; height: 40px; }
+  .logo-anji { font-size: .92rem; letter-spacing: .06em; }
+  .logo-col { font-size: .42rem; letter-spacing: .26em; }
+  .logo-foot img { width: 150px; }
+}
+@media (max-width: 360px) {
+  .logo-anji { font-size: .8rem; }
+  .logo-col { font-size: .36rem; letter-spacing: .2em; }
+}

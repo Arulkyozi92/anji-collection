@@ -16,7 +16,9 @@ Belum di-deploy ke mana pun.
 
 ## Logo
 
-`logo/logo-anji-gelap.png` (latar gelap) dan `logo/logo-anji-bening.png` (latar transparan), 2000×2000.
+Logo resmi toko (kiriman WA Najib, 13 Des 2026) dipakai di website: `img/logo-lambang.png` (lambang AC, di bar atas) dan `img/logo-anji.png` (logo utuh, di footer), dipotong dari gambar asli di `asal/` (tidak ikut di repo) dengan `scripts/logo-wa.py asal/logo-wa-najib.webp img`; ikon tab dibuat dari lambangnya oleh `scripts/favicon.py img` (jalankan sebelum lambangnya diperkecil).
+
+Logo rancangan lama (tidak dipakai lagi): `logo/logo-anji-gelap.png` (latar gelap) dan `logo/logo-anji-bening.png` (latar transparan), 2000×2000.
 Sumbernya `scripts/logo.py`, yang menulis `logo/logo-anji.html`. Untuk membuat PNG-nya lagi, jalankan server lokal di port 3055 lalu:
 `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --window-size=1000,1000 --force-device-scale-factor=2 --virtual-time-budget=6000 --screenshot=logo/logo-anji-gelap.png http://127.0.0.1:3055/logo/logo-anji.html`
 (tambah `--default-background-color=00000000` dan `?bening` di alamatnya untuk versi transparan).
